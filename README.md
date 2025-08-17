@@ -4,9 +4,9 @@ A comprehensive demand forecasting system for Walmart stores using advanced mach
 
 ## 🚀 Live Demo
 
-**🌐 Application**: [Deploy to Streamlit Cloud](https://share.streamlit.io/)
+**🌐 Application**: [Deploy to Streamlit Cloud](https://walmartdemandforecasting.streamlit.app/)
 
-**📊 GitHub**: [View Source Code](https://github.com/yourusername/walmart-demand-forecasting)
+**📊 GitHub**: [View Source Code](https://github.com/shivadhanush1216/-Walmart-Demand-Forecasting-System)
 
 ## ✨ Features
 
@@ -31,8 +31,8 @@ A comprehensive demand forecasting system for Walmart stores using advanced mach
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/walmart-demand-forecasting.git
-cd walmart-demand-forecasting
+git clone https://github.com/shivadhanush1216/-Walmart-Demand-Forecasting-System
+cd demand-forecasting
 ```
 
 2. **Create virtual environment**
@@ -62,12 +62,6 @@ streamlit run app.py
 1. Fork this repository
 2. Connect to [Streamlit Cloud](https://share.streamlit.io/)
 3. Deploy automatically
-
-#### **Heroku**
-
-1. Install Heroku CLI
-2. Run: `heroku create your-app-name`
-3. Deploy: `git push heroku main`
 
 ## 📁 Project Structure
 
@@ -131,8 +125,8 @@ walmart-demand-forecasting/
 
 ```bash
 # Clone and setup
-git clone https://github.com/yourusername/walmart-demand-forecasting.git
-cd walmart-demand-forecasting
+git clone https://github.com/shivadhanush1216/-Walmart-Demand-Forecasting-System
+cd demand-forecasting
 
 # Install and run
 pip install -r requirements.txt
@@ -168,7 +162,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-- **Project Link**: [https://github.com/yourusername/walmart-demand-forecasting](https://github.com/yourusername/walmart-demand-forecasting)
+- **Project Link**: [https://github.com/yourusername/walmart-demand-forecasting](https://github.com/shivadhanush1216/-Walmart-Demand-Forecasting-System)
 - **Issues**: [GitHub Issues](https://github.com/yourusername/walmart-demand-forecasting/issues)
 
 ---
